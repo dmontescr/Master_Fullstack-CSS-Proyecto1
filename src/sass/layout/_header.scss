@@ -1,0 +1,73 @@
+@use "../abstracts/mixins" as m;
+@use "../abstracts/variables" as v;
+@use "../base/typography" as t;
+
+header {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+
+  .header {
+    &__nav-primary {
+      ul {
+        @include m.reset-list();
+        gap: 56px;
+        a {
+          text-decoration: none;
+          color: v.$dark_blue;
+          font-family: t.$primary-font;
+          font-size: t.$size-small;
+          font-weight: t.$weight-regular;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+        li:last-of-type {
+          position: relative;
+          & a::before {
+            content: url(../../img/icon_desplegable.svg);
+            position: absolute;
+            right: -30px;
+            top: 1px;
+          }
+        }
+      }
+    }
+    &__login {
+      &-search,
+      &-cart {
+        display: block;
+        width: 32px;
+        height: 32px;
+        color: v.$dark_blue;
+
+        &:hover {
+          translate: 0px 2px;
+        }
+      }
+
+      ul {
+        @include m.reset-list();
+        gap: 32px;
+        img {
+          width: 32px;
+        }
+      }
+      &-signin {
+        margin-left: 66px;
+        color: v.$dark_blue;
+        text-decoration: underline;
+        font-family: t.$secondary-font;
+        font-size: t.$size-small;
+        font-weight: t.$weight-regular;
+        &:hover {
+          text-decoration: none;
+        }
+      }
+    }
+  }
+}

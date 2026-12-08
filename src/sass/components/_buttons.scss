@@ -1,0 +1,11 @@
+@use "../abstracts/mixins" as m;
+@use "../abstracts/variables" as v;
+
+.btn {
+  @include m.button();
+
+  &:hover {
+    background-color: rgba($color: v.$dark_blue, $alpha: 0.7);
+    color: v.$white;
+  }
+}
