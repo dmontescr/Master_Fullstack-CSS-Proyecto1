@@ -10,7 +10,7 @@ Maquetación de la sección **Header-Hero** para **GlowQueen**, un centro de est
 
 ## 📸 Vista Previa
 
-
+![Vista previa de GlowQueen - Header Spa & Beauty](./Proyecto1_1920x1080.png)
 
 ---
 
