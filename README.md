@@ -4,7 +4,7 @@ Proyecto final **1 de 5** (*CSS Tarea entregable 1 — Header Spa & Beauty*) des
 
 Maquetación de la sección **Header-Hero** para **GlowQueen**, un centro de estética, spa y cuidado facial. El objetivo principal de esta entrega es lograr la máxima fidelidad visual respecto al diseño estático proporcionado en Figma y PDF, cuidando la arquitectura de estilos con Sass, la semántica del HTML y las microinteracciones en estado `:hover`.
 
-🔗 **Demo en vivo:** [Ver proyecto desplegado](https://tu-usuario.github.io/nombre-del-repo](https://dmontescr.github.io/Master_Fullstack-CSS-Proyecto1 )
+🔗 **Demo en vivo:** [Ver proyecto desplegado](https://dmontescr.github.io/Master_Fullstack-CSS-Proyecto1/)
 
 ---
 
