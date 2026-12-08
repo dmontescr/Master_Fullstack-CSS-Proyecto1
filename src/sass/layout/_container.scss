@@ -1,8 +1,8 @@
 @use "../abstracts/variables" as v;
 
 .container {
-  max-width: 1920px;
-  height: 1080px;
+  max-width: 1440px;
+  min-height: 1080px;
   margin-left: auto;
   margin-right: auto;
   padding-left: 16px;
@@ -11,7 +11,7 @@
   background-image: url(../../img/woman.png);
   background-size: 1440px;
   background-repeat: no-repeat;
-  background-position: 65% 0%;
+  background-position: 150px 0px;
 
   &::before {
     content: "";
@@ -19,7 +19,7 @@
     height: 100%;
     background-image: url(../../img/icon_background.svg);
     background-repeat: no-repeat;
-    background-position: 50% 10%;
+    background-position: 75% 15%;
     position: absolute;
     z-index: -1;
     opacity: 0.1;

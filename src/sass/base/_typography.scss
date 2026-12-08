@@ -7,12 +7,12 @@ $weight-regular: 400;
 $weight-medium: 500;
 $weight-bold: 700;
 
-$size-small: 18px;
-$size-medium: 24px;
-$size-large: 36px;
-$size-xlarge: 64px;
+$size-small: 18px * $reduction-ratio;
+$size-medium: 24px * $reduction-ratio;
+$size-large: 36px * $reduction-ratio;
+$size-xlarge: 64px * $reduction-ratio;
 
-$heigth-small: 27px;
-$heigth-medium: 40px;
-$heigth-large: 54px;
-$heigth-xlarge: 80px;
+$heigth-small: 27px * $reduction-ratio;
+$heigth-medium: 40px * $reduction-ratio;
+$heigth-large: 54px * $reduction-ratio;
+$heigth-xlarge: 80px * $reduction-ratio;
