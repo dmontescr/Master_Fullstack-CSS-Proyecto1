@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#0F0F0F"/>
+  <!-- Left angle bracket < -->
+  <path fill="#FAF8F5" d="M140 214 L80 256 L140 298 L140 282 L102 256 L140 230 Z"/>
+  <!-- Right angle bracket > -->
+  <path fill="#FAF8F5" d="M372 214 L432 256 L372 298 L372 282 L410 256 L372 230 Z"/>
+  <!-- High-contrast Didone D -->
+  <path fill="#FAF8F5" fill-rule="evenodd" d="
+    M143 194 H206 C244 194 265 218 265 256 C265 294 244 318 206 318 H143 V315
+    C152 315 156 310 156 301 V211 C156 202 152 197 143 197 Z
+    M174 198 V314 H202 C230 314 245 292 245 256 C245 220 230 198 202 198 Z"/>
+  <!-- High-contrast Didone M -->
+  <path fill="#FAF8F5" d="
+    M237 194 H267 L303 288 L339 194 H369 V197
+    C360 197 356 202 356 211 V301 C356 310 360 315 369 315 V318
+    H325 V315 C334 315 338 310 338 301 V210 L297 318 H292 L251 210 V301
+    C251 310 255 315 264 315 V318 H237 V315 C245 315 247 310 247 301 V211
+    C247 202 244 197 237 197 Z"/>
+</svg>
